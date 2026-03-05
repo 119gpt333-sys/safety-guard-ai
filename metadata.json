@@ -1,0 +1,5 @@
+{
+  "name": "소방 안전 분석기",
+  "description": "An AI-powered application for fire and safety risk assessment. Upload images to receive instant hazard analysis, safety measures, and chat with an expert AI or edit images for safety training simulations.",
+  "requestFramePermissions": []
+}
